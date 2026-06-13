@@ -1,0 +1,15 @@
+============================================================
+MAVTrap — Honeypot MAVLink instrumente
+  scenario : spoofing
+  duree    : 190.0 s
+  sortie   : data/logs/spoofing_run24.csv
+============================================================
+[honeypot] connexion a SITL en coulisses : 127.0.0.1:5762
+[honeypot] flux telemetrie demande a SITL (MAV_DATA_STREAM_ALL)
+[honeypot] faux drone expose sur 127.0.0.1:14560, attente d'un client...
+[honeypot] client connecte depuis ('127.0.0.1', 37802)
+[honeypot] client deconnecte, fin de la capture.
+------------------------------------------------------------
+[honeypot] journal ecrit : /home/souleymanou/Téléchargements/mavtrap/data/logs/spoofing_run24.csv
+[honeypot] messages journalises : 22087 (a2d=4101, d2a=17986)
+[honeypot] capture terminee avec succes.

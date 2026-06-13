@@ -1,0 +1,11 @@
+============================================================
+MAVTrap — attaque par SPOOFING d'identites
+  cible       : tcp:127.0.0.1:14560  (le honeypot)
+  identites   : 4 -> [1, 255, 100, 50]
+  rotation    : slow   rate : 30 msg/s
+  duree       : 170.0 s
+============================================================
+[spoof] drone leurre detecte (systeme 1).
+[spoof] debut de l'usurpation...
+------------------------------------------------------------
+[spoof] usurpation terminee : 4974 messages envoyes au nom de 4 identites distinctes.

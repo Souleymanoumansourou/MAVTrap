@@ -1,0 +1,15 @@
+============================================================
+MAVTrap — Honeypot MAVLink instrumente
+  scenario : replay
+  duree    : 180.0 s
+  sortie   : data/logs/replay_run50.csv
+============================================================
+[honeypot] connexion a SITL en coulisses : 127.0.0.1:5762
+[honeypot] flux telemetrie demande a SITL (MAV_DATA_STREAM_ALL)
+[honeypot] faux drone expose sur 127.0.0.1:14560, attente d'un client...
+[honeypot] client connecte depuis ('127.0.0.1', 58980)
+[honeypot] client deconnecte, fin de la capture.
+------------------------------------------------------------
+[honeypot] journal ecrit : /home/souleymanou/Téléchargements/mavtrap/data/logs/replay_run50.csv
+[honeypot] messages journalises : 59111 (a2d=42187, d2a=16924)
+[honeypot] capture terminee avec succes.

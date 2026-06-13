@@ -1,0 +1,10 @@
+============================================================
+MAVTrap — attaque DoS (saturation)
+  cible    : tcp:127.0.0.1:14560  (le honeypot)
+  rate     : 200 msg/s   pattern : continuous
+  message  : ping          duree   : 150.0 s
+============================================================
+[dos] drone leurre detecte (systeme 1).
+[dos] debut du flood...
+------------------------------------------------------------
+[dos] flood termine : 29584 messages envoyes en 150.0s (~197 msg/s reel).

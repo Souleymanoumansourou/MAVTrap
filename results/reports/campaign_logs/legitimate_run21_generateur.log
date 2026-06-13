@@ -1,0 +1,13 @@
+============================================================
+MAVTrap — generateur de trafic LEGITIME
+  cible : tcp:127.0.0.1:14560  (le honeypot)
+  plan  : hover
+  duree : 145.0 s
+============================================================
+[legit] attente d'un HEARTBEAT...
+[legit] HEARTBEAT recu : systeme 1, composant 0
+[legit] arme.
+[legit] decollage atteint (~9.2 m).
+[legit] plan hover : vol stationnaire.
+------------------------------------------------------------
+[legit] generation de trafic legitime terminee.

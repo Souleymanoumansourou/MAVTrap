@@ -1,0 +1,12 @@
+============================================================
+MAVTrap — attaque par REJEU (replay)
+  cible    : tcp:127.0.0.1:14560  (le honeypot)
+  capture  : 12.0s   speed : fast
+  duree    : 170.0s (totale)
+============================================================
+[replay] drone leurre detecte (systeme 1).
+[replay] phase 1/2 : capture du trafic pendant 12.0s...
+[replay] capture terminee : 1783 messages enregistres.
+[replay] phase 2/2 : rejeu en boucle de la sequence capturee...
+------------------------------------------------------------
+[replay] rejeu termine : 46387 messages rejoues (sequence de 1783 messages bouclee).

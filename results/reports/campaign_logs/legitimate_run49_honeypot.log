@@ -1,0 +1,15 @@
+============================================================
+MAVTrap — Honeypot MAVLink instrumente
+  scenario : legitimate
+  duree    : 185.0 s
+  sortie   : data/logs/legitimate_run49.csv
+============================================================
+[honeypot] connexion a SITL en coulisses : 127.0.0.1:5762
+[honeypot] flux telemetrie demande a SITL (MAV_DATA_STREAM_ALL)
+[honeypot] faux drone expose sur 127.0.0.1:14560, attente d'un client...
+[honeypot] client connecte depuis ('127.0.0.1', 49444)
+[honeypot] client deconnecte, fin de la capture.
+------------------------------------------------------------
+[honeypot] journal ecrit : /home/souleymanou/Téléchargements/mavtrap/data/logs/legitimate_run49.csv
+[honeypot] messages journalises : 17646 (a2d=150, d2a=17496)
+[honeypot] capture terminee avec succes.

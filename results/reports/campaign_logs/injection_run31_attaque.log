@@ -1,0 +1,10 @@
+============================================================
+MAVTrap — attaque par INJECTION de commandes
+  cible    : tcp:127.0.0.1:14560  (le honeypot)
+  sysid    : 255   interval : 1.0s
+  jeu cmd  : mixed     duree    : 169.0s
+============================================================
+[inject] drone leurre detecte (systeme 1).
+[inject] debut de l'injection...
+------------------------------------------------------------
+[inject] injection terminee : 169 commandes envoyees, 169 COMMAND_ACK recus.

@@ -1,0 +1,11 @@
+{
+  "kruskal_significatives": 29,
+  "total_features": 29,
+  "effet_fort": 29,
+  "ablation": {
+    "toutes": 0.9939128580355172,
+    "sans_signatures": 0.9935225172662537,
+    "structurelles": 0.9788536136760277
+  },
+  "verdict_h1": true
+}
